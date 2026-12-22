@@ -248,7 +248,7 @@ main>.page-title{margin-top:var(--header-h)}
   .event-date{width:auto;align-self:flex-start;padding:.6rem 1.4rem}
 }
 
-.talk-banner{background:var(--cream-dark);border-bottom:1px solid rgba(22,36,61,.2);padding:1.6rem 0}
+.talk-banner{background:var(--cream-dark);border-top:1px solid rgba(22,36,61,.2);padding:1.6rem 0}
 .talk-banner .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between}
 .talk-banner img{flex:none;height:210px;width:auto;display:block}
 .talk-banner .wrap>div{flex:1 1 20rem}
