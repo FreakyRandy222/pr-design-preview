@@ -517,3 +517,8 @@ a[href^="tel:"]{white-space:nowrap}
 .sitemap-page .sitemap ul{margin:.4rem 0 .8rem 1.1rem;padding-left:1.1rem;border-left:2px solid var(--gold)}
 .sitemap-page .sitemap li{margin:.55rem 0}
 .sitemap-page .sitemap>li>a{font-weight:700}
+
+/* Home page video text fades out after 3 seconds */
+.hero-content{animation:taglineOut 1.5s ease 3s forwards}
+.hero-tagline{text-wrap:balance}
+@keyframes taglineOut{to{opacity:0;visibility:hidden}}
