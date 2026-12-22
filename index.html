@@ -66,6 +66,20 @@
     <span class="bars" aria-hidden="true"></span>
   </button>
 </section>
+<script>
+  /* Bring the title back each time the intro video starts over */
+  (function () {
+    var v = document.getElementById("heroVideo"), title = document.querySelector(".hero-content"), last = 0;
+    v.addEventListener("timeupdate", function () {
+      if (v.currentTime < 1 && last > 1) {
+        title.style.animation = "none";
+        void title.offsetWidth;
+        title.style.animation = "";
+      }
+      last = v.currentTime;
+    });
+  })();
+</script>
 
 <main id="main">
 
