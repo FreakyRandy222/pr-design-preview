@@ -22,7 +22,7 @@ body.site-pollockrandall .doc-list a,
 body.site-pollockrandall .services-strip a,
 body.site-pollockrandall .session-group summary,
 body.site-pollockrandall .player .now{font-style:normal;font-weight:600}
-body.site-pollockrandall .hero-tagline{font-style:normal;font-weight:600;letter-spacing:.01em}
+body.site-pollockrandall .hero-tagline{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600}
 body.site-pollockrandall blockquote{font-weight:500}
 
 /* Two phone numbers in the top corner */
