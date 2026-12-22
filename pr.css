@@ -93,3 +93,6 @@ body.site-pollockrandall .lb-img{border-color:var(--line)}
 @media (min-width:1000px){
   body.site-pollockrandall .foot-cols>div:nth-child(2) p{text-shadow:0 0 3px rgba(0,0,0,.75),0 0 8px rgba(0,0,0,.65),0 0 18px rgba(0,0,0,.5)}
 }
+
+/* Title is gone before the second scene of the PR video fades in (about 2.75s) */
+body.site-pollockrandall .hero-content{animation-delay:2s;animation-duration:.7s}
